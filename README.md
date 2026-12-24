@@ -1,5 +1,6 @@
 # Developer Onboarding Handbook 🚀
 
+Project Status: Developer A update
 A practical, step-by-step knowledge base for setting up a development environment, understanding company workflows, and working as a professional software developer.
 
 This handbook is built through hands-on practice and a simulated company onboarding experience.
